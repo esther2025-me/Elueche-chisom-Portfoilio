@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elueche Chisom Victory | UI/UX Product Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">ECV.</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#" class="nav-resume-btn" onclick="downloadResume(event)">Download CV ↓</a>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#skills" onclick="closeMenu()">Skills</a>
+  <a href="#experience" onclick="closeMenu()">Experience</a>
+  <a href="#projects" onclick="closeMenu()">Projects</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+  <a href="#" onclick="downloadResume(event); closeMenu()">Download CV ↓</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">UI/UX Product Designer</div>
+    <h1 class="hero-name">Elueche<br><span>Chisom</span><br>Victory.</h1>
+    <p class="hero-role">Creating intuitive digital experiences</p>
+    <p class="hero-tagline">View my work and contact me for opportunities internships, freelance & remote.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View Projects →</a>
+      <a href="#contact" class="btn-outline">Get in Touch</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-bg"></div>
+      <div class="hero-photo" id="heroPhotoBox">
+        <img id="heroImg" alt="Elueche Chisom Victory">
+        <div class="photo-placeholder" id="photoPlaceholder">
+          <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          <p>Your photo here</p>
+          <label class="photo-upload-label" for="photo-input">Upload Photo</label>
+        </div>
+      </div>
+      <div class="hero-badge">
+        <div class="badge-dot"></div>
+        <span class="badge-text">Open to opportunities</span>
+      </div>
+    </div>
+    <input type="file" id="photo-input" accept="image/*">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="fade-in">
+    <p class="section-tag">Who I am</p>
+    <h2 class="section-title">About Me</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-text fade-in">
+      <p>I am a passionate and detail-oriented UI/UX Product Designer focused on creating intuitive and user-centered digital experiences. I enjoy solving real user problems through research, design thinking, and creativity. I am constantly learning and improving my skills to build products that are both functional and visually appealing.</p>
+      <p>My goal is to grow into a highly skilled UI/UX designer working on impactful digital products that improve user experiences. I aim to gain hands-on experience through internships and real-world projects while continuously developing my design and problem-solving skills.</p>
+      <div class="avail-chips">
+        <span class="chip">Internship</span>
+        <span class="chip">Freelance</span>
+        <span class="chip">Remote</span>
+      </div>
+    </div>
+    <div class="about-visual fade-in">
+      <div class="info-card">
+        <div class="info-card-icon">🎓</div>
+        <div>
+          <h4>Education</h4>
+          <p>ESUT, Agbani — Industrial Chemistry</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">📍</div>
+        <div>
+          <h4>Location</h4>
+          <p>Enugu, Nigeria</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">💼</div>
+        <div>
+          <h4>Experience</h4>
+          <p>Product Design Trainee @ Product Hub Africa</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <div class="info-card-icon">🛠</div>
+        <div>
+          <h4>Primary Tool</h4>
+          <p>Figma, Adobe XD, Canva</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="fade-in">
+    <p class="section-tag">What I bring</p>
+    <h2 class="section-title">Skills & Tools</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="skills-grid fade-in">
+    <div class="skill-card">
+      <h3>Design Tools</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Figma</span>
+        <span class="skill-tag">Adobe XD</span>
+        <span class="skill-tag">Canva</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3>Core Skills</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Wireframing</span>
+        <span class="skill-tag">Prototyping</span>
+        <span class="skill-tag">User Research</span>
+        <span class="skill-tag">Usability Testing</span>
+        <span class="skill-tag">Visual Design</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3>Soft Skills</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Communication</span>
+        <span class="skill-tag">Problem Solving</span>
+        <span class="skill-tag">Teamwork</span>
+        <span class="skill-tag">Attention to Detail</span>
+        <span class="skill-tag">Time Management</span>
+      </div>
+    </div>
+  </div>
+  <div class="key-strengths fade-in">
+    <h3>Key Strengths</h3>
+    <div class="strength-pills">
+      <span class="strength-pill">User Research</span>
+      <span class="strength-pill">Wireframing</span>
+      <span class="strength-pill">Prototyping</span>
+      <span class="strength-pill">Communication</span>
+      <span class="strength-pill">Problem Solving</span>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="fade-in">
+    <p class="section-tag">Where I've worked</p>
+    <h2 class="section-title">Experience</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="exp-card fade-in">
+    <div class="exp-header">
+      <h3 class="exp-org">Product Hub Africa</h3>
+      <span class="exp-duration">Feb 2025 – Apr 2025</span>
+    </div>
+    <p class="exp-role">Product Design Trainee</p>
+    <p class="exp-desc">Participated in an intensive UI/UX bootcamp focused on user-centered design. Learned and applied skills in user research, wireframing, and prototyping while working on real-world design tasks.</p>
+    <div class="exp-achievement">
+      <span>🏅</span>
+      <span>Successfully completed the program and earned certification in UI/UX design.</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="fade-in">
+    <p class="section-tag">My work</p>
+    <h2 class="section-title">Projects</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="project-card fade-in">
+    <div class="project-images">
+      <div class="mockup-placeholder">
+        <svg width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="18" r="1"/></svg>
+        <p>Add mockup<br>screen 1</p>
+      </div>
+      <div class="mockup-placeholder">
+        <svg width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="18" r="1"/></svg>
+        <p>Add mockup<br>screen 2</p>
+      </div>
+      <div class="mockup-placeholder">
+        <svg width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="18" r="1"/></svg>
+        <p>Add mockup<br>screen 3</p>
+      </div>
+    </div>
+    <div class="project-body">
+      <div class="project-meta">
+        <span class="meta-tag meta-type">Mobile App</span>
+        <span class="meta-tag meta-role">UI/UX Designer</span>
+        <span class="meta-tag meta-tool">Figma</span>
+      </div>
+      <h2>Fitness App</h2>
+      <p>A user-centered fitness mobile application designed to help users track workouts and stay motivated on their fitness journey.</p>
+      <div class="project-section">
+        <h4>Problem Statement</h4>
+        <p>Many users struggle with consistency and motivation in fitness. The app was designed to simplify tracking and improve user engagement.</p>
+      </div>
+      <div class="project-section">
+        <h4>Features</h4>
+        <div class="feature-list">
+          <span class="feature-item">Workout Tracking</span>
+          <span class="feature-item">User-Friendly Dashboard</span>
+          <span class="feature-item">Clean Interface</span>
+          <span class="feature-item">Easy Navigation</span>
+        </div>
+      </div>
+      <div class="project-section">
+        <h4>Process & Learning</h4>
+        <p>Understanding user needs and creating a simple but effective interface. Improved skills in user research, wireframing, and designing intuitive user experiences.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="fade-in">
+    <p class="section-tag">Academic background</p>
+    <h2 class="section-title">Education</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="edu-card fade-in">
+    <div class="edu-icon">
+      <svg width="26" height="26" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><path d="M22 10l-10-7L2 10l10 7 10-7z"/><path d="M6 12v5c0 1.657 2.686 3 6 3s6-1.343 6-3v-5"/></svg>
+    </div>
+    <div>
+      <p class="edu-school">Enugu State University of Science and Technology, Agbani</p>
+      <p class="edu-course">Industrial Chemistry</p>
+      <p class="edu-duration">2024 – 2028</p>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="fade-in">
+    <p class="section-tag">Credentials</p>
+    <h2 class="section-title">Certifications</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="cert-grid fade-in" id="certGrid">
+    <div class="cert-card">
+      <div class="cert-image">
+        <img class="cert-img-tag" id="certImg0" alt="UI/UX Certification">
+        <div class="cert-img-placeholder" id="certPlaceholder0">
+          <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M8 6V4a2 2 0 014 0v2"/><circle cx="12" cy="13" r="2"/></svg>
+          <p>Certificate image</p>
+          <label class="cert-upload-btn" for="certUpload0">Upload Image</label>
+        </div>
+        <input type="file" id="certUpload0" accept="image/*" style="display:none" onchange="loadCertImg(0, this)">
+      </div>
+      <div class="cert-body">
+        <h3>UI/UX Design Certification</h3>
+        <p>Product Hub Africa</p>
+        <span class="cert-year">2025</span>
+      </div>
+    </div>
+    <div class="cert-card" id="addCertCard" style="border-style: dashed; cursor: pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height: 260px; gap: 12px; color: var(--gray-400);" onclick="addCertCard()">
+      <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+      <p style="font-size:.9rem; font-weight:600;">Add Certificate</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="fade-in">
+    <p class="section-tag">Let's connect</p>
+    <h2 class="section-title">Contact Me</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info fade-in">
+      <div class="contact-item">
+        <div class="contact-icon">📧</div>
+        <div class="contact-detail">
+          <span>Email</span>
+          <a href="mailto:eluechechisom@gmail.com">eluechechisom@gmail.com</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div class="contact-detail">
+          <span>Phone</span>
+          <a href="tel:+2349151256557">09151256557</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div class="contact-detail">
+          <span>Location</span>
+          <a href="#">Enugu, Nigeria</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🔗</div>
+        <div class="contact-detail">
+          <span>LinkedIn</span>
+          <a href="https://www.linkedin.com/in/elueche-chisom-579876404" target="_blank" rel="noopener">linkedin.com/in/elueche-chisom</a>
+        </div>
+      </div>
+      <a href="https://wa.me/2349151256557" target="_blank" class="wa-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+    <div class="fade-in">
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="fname">Full Name</label>
+          <input type="text" id="fname" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="femail">Email Address</label>
+          <input type="email" id="femail" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="fmsg">Message</label>
+          <textarea id="fmsg" placeholder="Tell me about your project or opportunity..." required></textarea>
+        </div>
+        <div class="form-success" id="formSuccess">✅ Message sent! I'll get back to you soon.</div>
+        <button type="submit" class="form-submit">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-name">Elueche Chisom Victory</span>
+  <div class="footer-links">
+    <a href="mailto:eluechechisom@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/elueche-chisom-579876404" target="_blank">LinkedIn</a>
+    <a href="https://wa.me/2349151256557" target="_blank">WhatsApp</a>
+  </div>
+  <span class="footer-copy">© 2025 Elueche Chisom Victory. All rights reserved.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
