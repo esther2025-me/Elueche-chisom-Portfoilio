@@ -202,6 +202,67 @@ function loadCertificateTexts() {
 }
 
 // ============================================
+// MOCKUP IMAGE UPLOAD FOR PROJECTS (13 PHOTOS)
+// ============================================
+window.uploadMockupImage = function(project, index, inputElement) {
+  if (!inputElement.files || !inputElement.files[0]) return;
+  
+  const file = inputElement.files[0];
+  const reader = new FileReader();
+  
+  reader.onload = function(evt) {
+    const imageData = evt.target.result;
+    
+    // Save to localStorage
+    localStorage.setItem(project + '_mockup_' + index, imageData);
+    
+    // Display the image
+    const imgElement = document.getElementById(project + 'Img' + index);
+    const placeholder = document.getElementById(project + 'Placeholder' + index);
+    
+    if (imgElement && placeholder) {
+      imgElement.src = imageData;
+      imgElement.classList.add('loaded');
+      placeholder.style.display = 'none';
+      console.log(project + ' mockup ' + index + ' uploaded successfully');
+    }
+  };
+  
+  reader.readAsDataURL(file);
+}
+
+// Load all saved mockup images
+function loadAllMockupImages() {
+  // Load Fitness App mockups (0-12) - 13 photos
+  for (let i = 0; i <= 12; i++) {
+    const savedImage = localStorage.getItem('fitness_mockup_' + i);
+    if (savedImage) {
+      const imgElement = document.getElementById('fitnessImg' + i);
+      const placeholder = document.getElementById('fitnessPlaceholder' + i);
+      if (imgElement && placeholder) {
+        imgElement.src = savedImage;
+        imgElement.classList.add('loaded');
+        placeholder.style.display = 'none';
+      }
+    }
+  }
+  
+  // Load Practice Project mockups (0-2)
+  for (let i = 0; i <= 2; i++) {
+    const savedImage = localStorage.getItem('practice_mockup_' + i);
+    if (savedImage) {
+      const imgElement = document.getElementById('practiceImg' + i);
+      const placeholder = document.getElementById('practicePlaceholder' + i);
+      if (imgElement && placeholder) {
+        imgElement.src = savedImage;
+        imgElement.classList.add('loaded');
+        placeholder.style.display = 'none';
+      }
+    }
+  }
+}
+
+// ============================================
 // CONTACT FORM HANDLER
 // ============================================
 window.handleSubmit = function(e) {
@@ -233,7 +294,8 @@ window.handleSubmit = function(e) {
 // ============================================
 window.downloadResume = function(e) {
   e.preventDefault();
-  alert('📄 To add your resume:\n1. Place your resume PDF in the same folder\n2. Replace this alert with:\n   window.location.href = "your-resume.pdf";');
+  // This will download the PDF if it exists in the same folder
+  window.location.href = 'Elueche_Chisom_Victory_CV.pdf';
 };
 
 // ============================================
@@ -282,6 +344,7 @@ function init() {
   console.log('Initializing...');
   loadAllCertificatesOnStart();
   loadCertificateTexts();
+  loadAllMockupImages();
 }
 
 if (document.readyState === 'loading') {
